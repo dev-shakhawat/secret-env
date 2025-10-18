@@ -6,7 +6,7 @@
   "module": "index.mjs",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YourUsername/secret-env.git"
+    "url": "git+https://github.com/dev-shakhawat/secret-env.git"
   },
   "keywords": [
     "env",
@@ -24,7 +24,7 @@
   "author": "MD. Shakhawat Hossain",
   "license": "MIT",
     "bugs": {
-    "url": "https://github.com/YourUsername/secret-env/issues"
+    "url": "https://github.com/dev-shakhawat/secret-env/issues"
   },
-  "homepage": "https://github.com/YourUsername/secret-env#readme"
+  "homepage": "https://github.com/dev-shakhawat/secret-env#readme"
 }
