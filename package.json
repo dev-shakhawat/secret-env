@@ -1,0 +1,30 @@
+{
+  "name": "secret-env",
+  "version": "1.0.1",
+  "description": "A secure dual module alternative to dotenv (.secret-env with example & git protection)",
+  "main": "index.cjs",
+  "module": "index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YourUsername/secret-env.git"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "secret-env",
+    "safe-env",
+    "safe-dotenv",
+    "secret-dotenv",
+    "private-env",
+    "environment",
+    "security",
+    "config",
+    "nodejs"
+  ],
+  "author": "MD. Shakhawat Hossain",
+  "license": "MIT",
+    "bugs": {
+    "url": "https://github.com/YourUsername/secret-env/issues"
+  },
+  "homepage": "https://github.com/YourUsername/secret-env#readme"
+}
